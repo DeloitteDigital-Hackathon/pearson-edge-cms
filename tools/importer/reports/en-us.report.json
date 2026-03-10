@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "url": "https://www.pearson.com/en-us.html",
+  "path": "en-us",
+  "timestamp": "2026-03-09T17:32:05.727Z",
+  "title": "Create new possibilities with Pearson. Start learning today.",
+  "template": "homepage",
+  "blocks": [
+    "hero-video",
+    "carousel-promo",
+    "columns-media",
+    "columns-feature",
+    "columns-feature",
+    "hero-banner",
+    "columns-split",
+    "hero-statement",
+    "columns-icon",
+    "columns-text"
+  ]
+}

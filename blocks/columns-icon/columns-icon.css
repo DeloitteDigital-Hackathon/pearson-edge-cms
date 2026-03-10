@@ -1,0 +1,33 @@
+.columns-icon > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.columns-icon img {
+  width: 100%;
+}
+
+.columns-icon > div > div {
+  order: 1;
+}
+
+.columns-icon > div > .columns-icon-img-col {
+  order: 0;
+}
+
+.columns-icon > div > .columns-icon-img-col img {
+  display: block;
+}
+
+@media (width >= 900px) {
+  .columns-icon > div {
+    align-items: center;
+    flex-direction: unset;
+    gap: 24px;
+  }
+
+  .columns-icon > div > div {
+    flex: 1;
+    order: unset;
+  }
+}
