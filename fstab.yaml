@@ -1,0 +1,4 @@
+mountpoints:
+  /:
+    url: https://author-p9507-e143120.adobeaemcloud.com/bin/franklin.delivery/DeloitteDigital-Hackathon/pearson-edge-cms/main
+    type: markup

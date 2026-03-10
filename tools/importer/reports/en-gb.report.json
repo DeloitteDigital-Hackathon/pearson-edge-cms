@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.pearson.com/en-gb.html",
+  "path": "en-gb",
+  "timestamp": "2026-03-09T17:32:16.390Z",
+  "title": "Pearson | The World's Leading Education Provider",
+  "template": "homepage",
+  "blocks": [
+    "hero-video",
+    "carousel-promo",
+    "columns-media",
+    "columns-feature",
+    "hero-banner",
+    "hero-statement",
+    "columns-icon",
+    "columns-text"
+  ]
+}

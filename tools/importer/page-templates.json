@@ -1,0 +1,174 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.pearson.com/en-us.html",
+        "https://www.pearson.com/en-gb.html"
+      ],
+      "description": "Locale homepage landing page with hero banner, audience segment cards, featured content, and promotional sections",
+      "blocks": [
+        {
+          "name": "hero-video",
+          "instances": [
+            "section.background-video--waves"
+          ]
+        },
+        {
+          "name": "carousel-promo",
+          "instances": [
+            ".carousel-v2.carousel"
+          ]
+        },
+        {
+          "name": "columns-media",
+          "instances": [
+            "section.column-control.flex-layout--vertically-centered:has(.youtube-video)"
+          ]
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "section.column-control:has(.offset-image-bleed-start)"
+          ]
+        },
+        {
+          "name": "hero-banner",
+          "instances": [
+            "section.column-control.bgcolor--background-dark.cc-gradient"
+          ]
+        },
+        {
+          "name": "columns-split",
+          "instances": [
+            "section.column-control:has(.content-tile-color-block--half-img)"
+          ]
+        },
+        {
+          "name": "hero-statement",
+          "instances": [
+            "section.column-control.bgcolor--background-medium-gray .content-tile.content-tile-landscape--60-40"
+          ]
+        },
+        {
+          "name": "columns-icon",
+          "instances": [
+            "section.column-control.bgcolor--background-medium.has-padding-bottom--15 .content-tile.content-tile-landscape--17-83"
+          ]
+        },
+        {
+          "name": "columns-text",
+          "instances": [
+            "section.column-control.flex-layout--pin-cta.bgcolor--background-medium"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero with Promotional Carousel",
+          "selector": "section.column-control.background-video--waves",
+          "style": "dark-purple",
+          "blocks": [
+            "hero-video",
+            "carousel-promo"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Video and See Yourself Bigger",
+          "selector": "section.column-control.flex-layout--vertically-centered:has(.youtube-video)",
+          "style": null,
+          "blocks": [
+            "columns-media"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Study Prep Feature",
+          "selector": "section.column-control:has(.offset-image-bleed-start):has(.content-tile__title)",
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "College and Career Readiness",
+          "selector": "section.column-control.bgcolor--background-dark.cc-gradient",
+          "style": null,
+          "blocks": [
+            "hero-banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Flexible Mobile Learning",
+          "selector": "section.column-control.flex-layout--vertically-centered:has(.content-tile__title)",
+          "style": null,
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "Transform Careers",
+          "selector": "section.column-control:has(.content-tile-color-block--half-img)",
+          "style": null,
+          "blocks": [
+            "columns-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-7",
+          "name": "Learning Never Stops Banner",
+          "selector": "section.column-control.bgcolor--background-medium-gray",
+          "style": "dark-grey",
+          "blocks": [
+            "hero-statement"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-8",
+          "name": "About Pearson",
+          "selector": [
+            "section.column-control.bgcolor--background-medium.has-padding-bottom--15",
+            "section.column-control.flex-layout--pin-cta.bgcolor--background-medium"
+          ],
+          "style": "light-grey",
+          "blocks": [
+            "columns-icon",
+            "columns-text"
+          ],
+          "defaultContent": []
+        }
+      ]
+    },
+    {
+      "name": "segment-landing-page",
+      "urls": [
+        "https://www.pearson.com/en-us/schools.html",
+        "https://www.pearson.com/en-us/higher-education.html",
+        "https://www.pearson.com/en-us/work.html",
+        "https://www.pearson.com/en-us/explore-pearson.html"
+      ],
+      "description": "Audience segment landing page with hero, product/service offerings, testimonials, and call-to-action sections",
+      "blocks": []
+    },
+    {
+      "name": "sign-in-page",
+      "urls": [
+        "https://login.pearson.com/v1/piapi/iesui/signin"
+      ],
+      "description": "Authentication sign-in page with login form, SSO options, and account recovery links",
+      "blocks": []
+    }
+  ]
+}

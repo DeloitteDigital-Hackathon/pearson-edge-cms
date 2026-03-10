@@ -1,0 +1,16 @@
+{
+  "type": "xwalk",
+  "libraryUrl": "https://main--sta-xwalk-boilerplate--aemysites.aem.page/tools/sidekick/library.json",
+  "authorEnvironment": "https://author-p9507-e143120.adobeaemcloud.com/",
+  "projectName": "pearson-edge-cms",
+  "repository": "https://github.com/DeloitteDigital-Hackathon/pearson-edge-cms.git",
+  "locales": [
+    "en-gb",
+    "en-us"
+  ],
+  "notes": {
+    "fstab": "No fstab.yaml exists yet. For xwalk projects, fstab.yaml must include a contentSourceUrl pointing to the AEM author instance.",
+    "authoring": "Universal Editor (xwalk) authoring. Blocks require _<block-name>.json model files in blocks/<block-name>/ directories and field hinting in HTML for proper content binding."
+  },
+  "contentHostUrl": "author-p9507-e143120.adobeaemcloud.com"
+}
